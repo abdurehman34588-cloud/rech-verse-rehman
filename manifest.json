@@ -1,0 +1,24 @@
+{
+  "name": "Tech Verse Rehman",
+  "short_name": "TechVerse",
+  "description": "Learn Artificial Intelligence, AI tools, technology, software tutorials, freelancing, automation, productivity, and digital skills with Tech Verse Rehman.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#00BFFF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./assets/logo.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/logo.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}

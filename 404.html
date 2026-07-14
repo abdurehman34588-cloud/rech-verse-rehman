@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Tech Verse Rehman</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .error-container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            background: var(--gradient-hero);
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .error-code {
+            font-family: var(--font-headings);
+            font-size: clamp(6rem, 15vw, 10rem);
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(135deg, var(--primary) 0%, #00ffc4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 50px rgba(0, 191, 255, 0.3);
+            margin-bottom: 10px;
+            animation: glitch 1.5s infinite alternate;
+        }
+        .error-message {
+            font-family: var(--font-headings);
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .error-description {
+            color: var(--text-muted);
+            max-width: 500px;
+            margin-bottom: 40px;
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+        }
+        .error-glow {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 191, 255, 0.15) 0%, transparent 70%);
+            filter: blur(40px);
+            z-index: 1;
+            animation: floatGlow 10s infinite ease-in-out;
+        }
+        @keyframes floatGlow {
+            0%, 100% { transform: translate(-50px, -50px); }
+            50% { transform: translate(50px, 50px); }
+        }
+        @keyframes glitch {
+            0% { transform: skew(0deg); }
+            20% { transform: skew(-1deg); }
+            40% { transform: skew(0.5deg); }
+            60% { transform: skew(-0.5deg); }
+            80% { transform: skew(1deg); }
+            100% { transform: skew(0deg); }
+        }
+        .error-content-box {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-glow"></div>
+        <div class="error-content-box">
+            <div class="error-code">404</div>
+            <h1 class="error-message">Lost in the Tech Verse</h1>
+            <p class="error-description">The digital node you are looking for has been decommissioned or relocated to a different tech sector.</p>
+            <a href="./index.html" class="btn btn-primary">
+                <i class="fa-solid fa-house"></i> Return to Main Grid
+            </a>
+        </div>
+    </div>
+</body>
+</html>

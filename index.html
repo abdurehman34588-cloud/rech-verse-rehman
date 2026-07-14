@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Verse Rehman | AI, Technology & Digital Skills</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Learn Artificial Intelligence, AI tools, technology, software tutorials, freelancing, automation, productivity, and digital skills with Tech Verse Rehman.">
+    <meta name="keywords" content="Tech Verse Rehman, Abdur Rehman, AI tutorials, Tech News, Artificial Intelligence, Automation, Freelancing, Digital Skills, Software Guides, ChatGPT">
+    <meta name="author" content="Abdur Rehman">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://techverserehman.com/">
+    <meta property="og:title" content="Tech Verse Rehman | AI, Technology & Digital Skills">
+    <meta property="og:description" content="Learn Artificial Intelligence, AI tools, technology, software tutorials, freelancing, automation, productivity, and digital skills with Tech Verse Rehman.">
+    <meta property="og:image" content="./assets/logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://techverserehman.com/">
+    <meta property="twitter:title" content="Tech Verse Rehman | AI, Technology & Digital Skills">
+    <meta property="twitter:description" content="Learn Artificial Intelligence, AI tools, technology, software tutorials, freelancing, automation, productivity, and digital skills with Tech Verse Rehman.">
+    <meta property="twitter:image" content="./assets/logo.png">
+
+    <!-- Favicon & Web Manifest -->
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+    <link rel="apple-touch-icon" href="./assets/logo.png">
+    <link rel="manifest" href="./manifest.json">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./styles.css">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://techverserehman.com/#website",
+          "url": "https://techverserehman.com/",
+          "name": "Tech Verse Rehman",
+          "description": "Learn Artificial Intelligence, AI tools, technology, software tutorials, freelancing, automation, productivity, and digital skills with Tech Verse Rehman.",
+          "publisher": {
+            "@id": "https://techverserehman.com/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://techverserehman.com/#organization",
+          "name": "Tech Verse Rehman",
+          "url": "https://techverserehman.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://techverserehman.com/assets/logo.png",
+            "caption": "Tech Verse Rehman"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@TechVerseRehman",
+            "https://www.tiktok.com/@techverserehman",
+            "https://www.instagram.com/techverserehman",
+            "https://www.linkedin.com/in/techverserehman"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://techverserehman.com/#person",
+          "name": "Abdur Rehman",
+          "jobTitle": "Content Creator & Educator",
+          "worksFor": {
+            "@id": "https://techverserehman.com/#organization"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/techverserehman"
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- SCROLL PROGRESS INDICATOR -->
+    <div id="scroll-progress"></div>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader-wrapper">
+        <div class="loader-container">
+            <div class="loader-pulse"></div>
+            <div class="loader-text">TECH VERSE REHMAN</div>
+        </div>
+    </div>
+
+    <!-- STICKY GLASSMORPHIC NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="./assets/logo.png" alt="Tech Verse Rehman Logo" class="logo-img">
+                <span>Tech Verse Rehman</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#tools" class="nav-link">AI Tools</a></li>
+                    <li><a href="#videos" class="nav-link">Videos</a></li>
+                    <li><a href="#news" class="nav-link">News & Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <!-- Hamburger Menu for Mobile -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN SECTIONS -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-particles" id="hero-particles"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge hero-badge">
+                        <i class="fa-solid fa-circle-nodes"></i> Digital Tech Hub
+                    </div>
+                    <h1 class="hero-title">
+                        Explore • Learn • Grow <br>
+                        with <span class="glow-text">Tech Verse Rehman</span>
+                    </h1>
+                    <p class="hero-description">
+                        Empowering millions with Artificial Intelligence, modern technology, digital automation, freelancing tricks, and high-income productivity skills.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#videos" class="btn btn-primary">
+                            <i class="fa-solid fa-play"></i> Watch Tutorials
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-envelope"></i> Work With Me
+                        </a>
+                    </div>
+                    
+                    <div class="hero-socials">
+                        <span class="hero-socials-label">Connect:</span>
+                        <div class="hero-social-links">
+                            <a href="https://www.youtube.com/@TechVerseRehman" target="_blank" rel="noopener" class="social-icon-btn youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="https://www.tiktok.com/@techverserehman" target="_blank" rel="noopener" class="social-icon-btn tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="https://www.instagram.com/techverserehman" target="_blank" rel="noopener" class="social-icon-btn instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/techverserehman" target="_blank" rel="noopener" class="social-icon-btn linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-sphere"></div>
+                    <div class="visual-outline"></div>
+                    <div class="visual-img-container">
+                        <img src="./assets/profile.jpg" alt="Portrait of Tech Verse Rehman" class="visual-img">
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS SECTION -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-card glass-panel reveal-element">
+                    <i class="fa-brands fa-youtube stat-icon youtube"></i>
+                    <div class="stat-number" data-target="150000">0</div>
+                    <div class="stat-label">Subscribers</div>
+                </div>
+                <div class="stat-card glass-panel reveal-element">
+                    <i class="fa-brands fa-tiktok stat-icon tiktok"></i>
+                    <div class="stat-number" data-target="250000">0</div>
+                    <div class="stat-label">TikTok Followers</div>
+                </div>
+                <div class="stat-card glass-panel reveal-element">
+                    <i class="fa-brands fa-instagram stat-icon instagram"></i>
+                    <div class="stat-number" data-target="80000">0</div>
+                    <div class="stat-label">Instagram Followers</div>
+                </div>
+                <div class="stat-card glass-panel reveal-element">
+                    <i class="fa-brands fa-linkedin-in stat-icon linkedin"></i>
+                    <div class="stat-number" data-target="12000">0</div>
+                    <div class="stat-label">LinkedIn Connections</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About Abdur Rehman</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="reveal-element">
+                        <p class="about-intro-text">
+                            Welcome to the center of digital evolution. I am <strong>Abdur Rehman</strong>, the creator and driving force behind Tech Verse Rehman.
+                        </p>
+                        <p class="about-p">
+                            As a passionate tech educator, digital strategist, and AI enthusiast, my primary focus is simplifying complex futuristic concepts. I create highly digestible content centered around artificial intelligence (AI), software tutorials, automation, gadgets, digital skills, freelancing, and developer tools.
+                        </p>
+                        <p class="about-p">
+                            My journey has been defined by a constant pursuit of digital mastery. I firmly believe that technology shouldn't just be consumed—it should be customized to automate our lives, enhance productivity, and open up new financial opportunities.
+                        </p>
+                        
+                        <div class="mission-vision-cards">
+                            <div class="glass-panel mv-card">
+                                <i class="fa-solid fa-bullseye mv-icon"></i>
+                                <h3 class="mv-title">Mission</h3>
+                                <p class="mv-text">To empower people worldwide with AI, technology, and digital skills through easy-to-understand, high-quality educational content.</p>
+                            </div>
+                            <div class="glass-panel mv-card">
+                                <i class="fa-solid fa-eye mv-icon"></i>
+                                <h3 class="mv-title">Vision</h3>
+                                <p class="mv-text">To become a trusted global technology brand that helps millions of digital creators and freelancers learn, grow, and succeed.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reveal-element">
+                        <h3 class="timeline-title"><i class="fa-solid fa-timeline text-primary"></i> Timeline / Journey</h3>
+                        <div class="timeline-container">
+                            <div class="timeline-item">
+                                <div class="timeline-date">2022</div>
+                                <div class="glass-panel timeline-card">
+                                    <h4>Genesis of Tech Verse Rehman</h4>
+                                    <p>Launched the brand with the aim of teaching technology, coding, and software development concepts in simple terms.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2023</div>
+                                <div class="glass-panel timeline-card">
+                                    <h4>AI & Automation Focus</h4>
+                                    <p>Pivoted towards ChatGPT, Midjourney, and AI tools integration. Experienced massive organic community expansion across TikTok and YouTube.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2024 - 2025</div>
+                                <div class="glass-panel timeline-card">
+                                    <h4>Digital Skill Empowerment</h4>
+                                    <p>Created detailed tutorials on freelancing, digital marketing, and automated productivity frameworks, helping thousands make their first dollar online.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2026 (Present)</div>
+                                <div class="glass-panel timeline-card">
+                                    <h4>Comprehensive Digital Hub</h4>
+                                    <p>Built a centralized interactive platform and newsletter ecosystem to deliver direct-value courses, tech reviews, and custom AI tools recommendations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section" style="background: var(--bg-navy);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Teach</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="glass-panel skill-card reveal-element">
+                        <div class="skill-icon-box">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3 class="skill-title">Artificial Intelligence (AI)</h3>
+                        <p class="skill-desc">Harnessing advanced generative tools for content creation, workflow automation, and custom model prompt engineering.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">ChatGPT</span>
+                            <span class="skill-tag">Midjourney</span>
+                            <span class="skill-tag">Claude</span>
+                            <span class="skill-tag">ElevenLabs</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel skill-card reveal-element">
+                        <div class="skill-icon-box">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="skill-title">Tech & Software Guides</h3>
+                        <p class="skill-desc">Providing detailed step-by-step walkthroughs of developer software, web utilities, and essential modern gadgets.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Web Development</span>
+                            <span class="skill-tag">API Integration</span>
+                            <span class="skill-tag">SaaS Platforms</span>
+                            <span class="skill-tag">UI/UX Basics</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel skill-card reveal-element">
+                        <div class="skill-icon-box">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3 class="skill-title">Automation & Productivity</h3>
+                        <p class="skill-desc">Designing seamless automation recipes to reduce manual work and optimize digital business processes.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Make.com</span>
+                            <span class="skill-tag">Zapier</span>
+                            <span class="skill-tag">Notion AI</span>
+                            <span class="skill-tag">Task Batching</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel skill-card reveal-element">
+                        <div class="skill-icon-box">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h3 class="skill-title">Freelancing & Business</h3>
+                        <p class="skill-desc">Mentoring beginners on how to secure clients, offer digital skills, write proposals, and build global freelance brands.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Upwork</span>
+                            <span class="skill-tag">Fiverr</span>
+                            <span class="skill-tag">Cold Outreach</span>
+                            <span class="skill-tag">Personal Branding</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel skill-card reveal-element">
+                        <div class="skill-icon-box">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </div>
+                        <h3 class="skill-title">Tech News & Reviews</h3>
+                        <p class="skill-desc">Keeping the audience updated on technological breakthroughs, silicon chip innovations, and latest gadget launches.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">AI News</span>
+                            <span class="skill-tag">Gadgets</span>
+                            <span class="skill-tag">Tech Politics</span>
+                            <span class="skill-tag">Future Tech</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel skill-card reveal-element">
+                        <div class="skill-icon-box">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="skill-title">Digital Marketing</h3>
+                        <p class="skill-desc">Teaching viral marketing hacks, video production processes, and SEO copywriting strategies to capture audience attention.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SEO</span>
+                            <span class="skill-tag">TikTok Growth</span>
+                            <span class="skill-tag">YouTube Algorithm</span>
+                            <span class="skill-tag">Copywriting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI TOOLS SHOWCASE -->
+        <section id="tools" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Curated Resources</span>
+                    <h2 class="section-title">Recommended AI Tools</h2>
+                </div>
+
+                <!-- Filter Navigation -->
+                <div class="filter-tabs reveal-element">
+                    <button class="filter-btn active" data-filter="all">All Tools</button>
+                    <button class="filter-btn" data-filter="productivity">Productivity</button>
+                    <button class="filter-btn" data-filter="image-gen">Image Gen</button>
+                    <button class="filter-btn" data-filter="llm">LLMs & Coding</button>
+                    <button class="filter-btn" data-filter="automation">Automation</button>
+                </div>
+
+                <!-- Tools Cards Grid -->
+                <div class="tools-grid">
+                    <!-- Tool 1 -->
+                    <div class="glass-panel tool-card reveal-element" data-category="llm">
+                        <div class="tool-top">
+                            <div class="tool-logo-box">
+                                <i class="fa-solid fa-message"></i>
+                            </div>
+                            <span class="tool-badge-rec"><i class="fa-solid fa-star"></i> Recommended</span>
+                        </div>
+                        <span class="tool-type">LLM / Writing</span>
+                        <h3 class="tool-name">ChatGPT</h3>
+                        <p class="tool-desc">The ultimate conversation partner for content writing, complex programming aid, business idea brainstorming, and task management.</p>
+                        <div class="tool-action">
+                            <a href="https://chatgpt.com" target="_blank" rel="noopener" class="tool-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Tool 2 -->
+                    <div class="glass-panel tool-card reveal-element" data-category="image-gen">
+                        <div class="tool-top">
+                            <div class="tool-logo-box">
+                                <i class="fa-solid fa-palette"></i>
+                            </div>
+                            <span class="tool-badge-rec"><i class="fa-solid fa-star"></i> Recommended</span>
+                        </div>
+                        <span class="tool-type">Image Generation</span>
+                        <h3 class="tool-name">Midjourney</h3>
+                        <p class="tool-desc">Industry-standard text-to-image generator that renders photorealistic, highly artistic visuals using customizable prompt scripts.</p>
+                        <div class="tool-action">
+                            <a href="https://midjourney.com" target="_blank" rel="noopener" class="tool-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Tool 3 -->
+                    <div class="glass-panel tool-card reveal-element" data-category="automation">
+                        <div class="tool-top">
+                            <div class="tool-logo-box">
+                                <i class="fa-solid fa-diagram-project"></i>
+                            </div>
+                            <span class="tool-badge-rec"><i class="fa-solid fa-star"></i> Recommended</span>
+                        </div>
+                        <span class="tool-type">Workflow Automation</span>
+                        <h3 class="tool-name">Make.com</h3>
+                        <p class="tool-desc">Visual drag-and-drop platform that connects various Web APIs to design completely automated digital marketing and lead generation paths.</p>
+                        <div class="tool-action">
+                            <a href="https://make.com" target="_blank" rel="noopener" class="tool-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Tool 4 -->
+                    <div class="glass-panel tool-card reveal-element" data-category="productivity">
+                        <div class="tool-top">
+                            <div class="tool-logo-box">
+                                <i class="fa-solid fa-folder-open"></i>
+                            </div>
+                        </div>
+                        <span class="tool-type">Workspaces / docs</span>
+                        <h3 class="tool-name">Notion AI</h3>
+                        <p class="tool-desc">Smart database and document manager equipped with integrated AI functions to summarize articles, write logs, and organize calendars.</p>
+                        <div class="tool-action">
+                            <a href="https://notion.so" target="_blank" rel="noopener" class="tool-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Tool 5 -->
+                    <div class="glass-panel tool-card reveal-element" data-category="llm">
+                        <div class="tool-top">
+                            <div class="tool-logo-box">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                        </div>
+                        <span class="tool-type">Coding & Reasoning</span>
+                        <h3 class="tool-name">Claude AI</h3>
+                        <p class="tool-desc">Anthropic's advanced model featuring massive context window size, ideal for code debugging, complex analysis, and technical document comprehension.</p>
+                        <div class="tool-action">
+                            <a href="https://claude.ai" target="_blank" rel="noopener" class="tool-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Tool 6 -->
+                    <div class="glass-panel tool-card reveal-element" data-category="productivity">
+                        <div class="tool-top">
+                            <div class="tool-logo-box">
+                                <i class="fa-solid fa-headphones"></i>
+                            </div>
+                        </div>
+                        <span class="tool-type">AI Voice / Audio</span>
+                        <h3 class="tool-name">ElevenLabs</h3>
+                        <p class="tool-desc">Top-tier generative voice generator capable of text-to-speech rendering, voice-cloning, and emotional intonation simulation in multiple languages.</p>
+                        <div class="tool-action">
+                            <a href="https://elevenlabs.io" target="_blank" rel="noopener" class="tool-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEOS SECTION -->
+        <section id="videos" class="section" style="background: var(--bg-navy);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Video Library</span>
+                    <h2 class="section-title">Featured YouTube Content</h2>
+                </div>
+
+                <div class="video-showcase-grid reveal-element">
+                    <!-- Interactive Video Player -->
+                    <div class="video-player-container">
+                        <div class="video-aspect">
+                            <iframe id="featured-video-player" src="https://www.youtube.com/embed/videoseries?list=PLjV78u31YhR4h-T1V66U9C46Vf7-41sUp" title="YouTube Video Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Video Playlist Sidebar -->
+                    <div class="glass-panel playlist-sidebar-container">
+                        <div class="playlist-header">
+                            <h3>Channel Highlights</h3>
+                        </div>
+                        <div class="playlist-items" id="playlist-items">
+                            <!-- JS will load items or we have placeholders for fallbacks -->
+                            <div class="playlist-item active" data-video-id="playlist" data-playlist-id="PLjV78u31YhR4h-T1V66U9C46Vf7-41sUp">
+                                <div class="playlist-thumb" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=150');">
+                                    <div class="playlist-thumb-play"><i class="fa-solid fa-play"></i></div>
+                                </div>
+                                <div class="playlist-info">
+                                    <h4 class="playlist-video-title">Official Playlists Showcase</h4>
+                                    <span class="playlist-video-duration">Tutorials Hub</span>
+                                </div>
+                            </div>
+                            <div class="playlist-item" data-video-id="ScMzIvxBSi4">
+                                <div class="playlist-thumb" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780efad99a?w=150');">
+                                    <div class="playlist-thumb-play"><i class="fa-solid fa-play"></i></div>
+                                </div>
+                                <div class="playlist-info">
+                                    <h4 class="playlist-video-title">Complete ChatGPT & AI Tools Guide</h4>
+                                    <span class="playlist-video-duration">15:20 mins</span>
+                                </div>
+                            </div>
+                            <div class="playlist-item" data-video-id="eDqJ8c3H3fU">
+                                <div class="playlist-thumb" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=150');">
+                                    <div class="playlist-thumb-play"><i class="fa-solid fa-play"></i></div>
+                                </div>
+                                <div class="playlist-info">
+                                    <h4 class="playlist-video-title">How to Automate Marketing Using Make.com</h4>
+                                    <span class="playlist-video-duration">22:45 mins</span>
+                                </div>
+                            </div>
+                            <div class="playlist-item" data-video-id="dQw4w9WgXcQ">
+                                <div class="playlist-thumb" style="background-image: url('https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=150');">
+                                    <div class="playlist-thumb-play"><i class="fa-solid fa-play"></i></div>
+                                </div>
+                                <div class="playlist-info">
+                                    <h4 class="playlist-video-title">Top 10 High-Paying Digital Skills in 2026</h4>
+                                    <span class="playlist-video-duration">18:10 mins</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LATEST ARTICLES & AI NEWS -->
+        <section id="news" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Information Stream</span>
+                    <h2 class="section-title">Latest Articles & AI News</h2>
+                </div>
+
+                <div class="news-grid">
+                    <!-- Article 1 -->
+                    <article class="glass-panel news-card reveal-element">
+                        <div class="news-img-box">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?w=400" alt="Artificial Intelligence Neural Network Concept" class="news-img" loading="lazy">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span><i class="fa-solid fa-calendar"></i> July 10, 2026</span>
+                                <span><i class="fa-solid fa-tag"></i> AI Trends</span>
+                            </div>
+                            <div class="news-title">
+                                <h3>GPT-5 & the Next Generation of AI Reasoning</h3>
+                            </div>
+                            <p class="news-excerpt">
+                                An inside look at the architectural advances of GPT-5. Discover how next-gen systems handle advanced multi-step logic and reason with logic engines.
+                            </p>
+                            <button class="news-readmore" onclick="alert('Full blog feature coming soon!')">Read Full Article <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="glass-panel news-card reveal-element">
+                        <div class="news-img-box">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400" alt="Business Data Automation Analytics Dashboard" class="news-img" loading="lazy">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span><i class="fa-solid fa-calendar"></i> June 28, 2026</span>
+                                <span><i class="fa-solid fa-tag"></i> Automation</span>
+                            </div>
+                            <div class="news-title">
+                                <h3>Zero-Code Business: Automating From Scratch</h3>
+                            </div>
+                            <p class="news-excerpt">
+                                Why manual work is becoming obsolete. We highlight three distinct Make.com patterns that allow you to automate client onboarding and billing pipelines.
+                            </p>
+                            <button class="news-readmore" onclick="alert('Full blog feature coming soon!')">Read Full Article <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="glass-panel news-card reveal-element">
+                        <div class="news-img-box">
+                            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400" alt="Freelance Office Setup Laptop Coffee" class="news-img" loading="lazy">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span><i class="fa-solid fa-calendar"></i> June 15, 2026</span>
+                                <span><i class="fa-solid fa-tag"></i> Freelancing</span>
+                            </div>
+                            <div class="news-title">
+                                <h3>Top Digital Skills to Master for Freelance Success</h3>
+                            </div>
+                            <p class="news-excerpt">
+                                The global marketplace is shifting. We explore why AI prompt management, automation setup, and copy-optimization are the most valued skills.
+                            </p>
+                            <button class="news-readmore" onclick="alert('Full blog feature coming soon!')">Read Full Article <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL MEDIA GALLERY / LIVE FEED MOCKUP -->
+        <section class="section" style="background: var(--bg-navy);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Visual Feed</span>
+                    <h2 class="section-title">Social Media Gallery</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Item 1: YouTube -->
+                    <div class="gallery-card reveal-element" style="background-image: url('https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=300'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fa-brands fa-youtube gallery-icon youtube"></i>
+                            <div class="gallery-text">Tech Verse Rehman Hub</div>
+                            <div class="gallery-text"><small>1.2M Views cumulative</small></div>
+                        </div>
+                    </div>
+                    <!-- Item 2: TikTok -->
+                    <div class="gallery-card reveal-element" style="background-image: url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=300'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fa-brands fa-tiktok gallery-icon tiktok"></i>
+                            <div class="gallery-text">Latest AI Trend Video</div>
+                            <div class="gallery-text"><small>80K Likes • 2.5K shares</small></div>
+                        </div>
+                    </div>
+                    <!-- Item 3: Instagram -->
+                    <div class="gallery-card reveal-element" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=300'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fa-brands fa-instagram gallery-icon instagram"></i>
+                            <div class="gallery-text">Tech Setup & Workspace</div>
+                            <div class="gallery-text"><small>4.8K Likes • 220 Comments</small></div>
+                        </div>
+                    </div>
+                    <!-- Item 4: LinkedIn -->
+                    <div class="gallery-card reveal-element" style="background-image: url('https://images.unsplash.com/photo-1573164713988-8665fc963095?w=300'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fa-brands fa-linkedin-in gallery-icon linkedin"></i>
+                            <div class="gallery-text">AI Automation Article</div>
+                            <div class="gallery-text"><small>500+ reposts • 1.2K likes</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="section testimonial-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title">What Our Community Says</h2>
+                </div>
+
+                <div class="carousel-container reveal-element">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide">
+                            <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                            <p class="testimonial-text">
+                                "Abdur Rehman's explanation of Make.com and ChatGPT API helped me create my first lead generation automation. I sold it to a local client for $400! His content is pure gold."
+                            </p>
+                            <div class="testimonial-user">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Kamran Khan Student testimonial" class="testimonial-avatar" loading="lazy">
+                                <span class="testimonial-name">Kamran Khan</span>
+                                <span class="testimonial-role">Freelance Automator</span>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide">
+                            <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                            <p class="testimonial-text">
+                                "There are thousands of AI channels, but Tech Verse Rehman is unique because he shows practical, actionable steps. No hype, just real-world value. Highly recommended!"
+                            </p>
+                            <div class="testimonial-user">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Sara Ahmed Student testimonial" class="testimonial-avatar" loading="lazy">
+                                <span class="testimonial-name">Sara Ahmed</span>
+                                <span class="testimonial-role">UI Designer & Content Creator</span>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="carousel-slide">
+                            <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                            <p class="testimonial-text">
+                                "I followed his YouTube tutorial on setting up a freelance profile on Upwork. Within 2 weeks, I got my first contract worth $150. His guidance on proposal writing is amazing."
+                            </p>
+                            <div class="testimonial-user">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Zain Malik Student testimonial" class="testimonial-avatar" loading="lazy">
+                                <span class="testimonial-name">Zain Malik</span>
+                                <span class="testimonial-role">Junior Web Developer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-arrow" id="prev-slide" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+                        <div class="carousel-dots" id="carousel-dots">
+                            <button class="carousel-dot active"></button>
+                            <button class="carousel-dot"></button>
+                            <button class="carousel-dot"></button>
+                        </div>
+                        <button class="carousel-arrow" id="next-slide" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Answers</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-container reveal-element">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>What is Tech Verse Rehman?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon-state"></i>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                Tech Verse Rehman is a dedicated educational technology platform and social media network curated by Abdur Rehman. Our goal is to break down artificial intelligence tools, digital marketing systems, freelancing methodologies, and automated setups into actionable tutorials.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Can I collaborate with Abdur Rehman?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon-state"></i>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                Yes! I am always open to reviewing modern gadgets, software utilities, SaaS platforms, or engaging in guest webinars. You can send a direct proposal through the Contact Form or reach out to techverserehman@gmail.com.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Do you provide personal mentorship?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon-state"></i>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                Currently, we provide resources, video tutorials, and interactive roadmap sheets for free across our channel ecosystem. We are designing a premium community platform for personalized digital marketing and freelancing coaching, which will launch soon. Join the newsletter to receive early updates!
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>How do I get recommendation lists for AI tools?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon-state"></i>
+                        </button>
+                        <div class="faq-content">
+                            <div class="faq-content-inner">
+                                We regularly update the Recommended AI Tools section of this website. If you are subscribed to our newsletter, you will get a curated checklist of the newest and most effective AI workflows directly in your inbox.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section" style="background: var(--bg-navy);">
+            <div class="container contact-layout">
+                <!-- Info block -->
+                <div class="glass-panel contact-info-card reveal-element">
+                    <div class="contact-info-top">
+                        <h3>Reach Out Today</h3>
+                        <p>Have a question, sponsorship idea, or custom tutorial request? Fill out the form or write to me directly via email. Let's build something digital together.</p>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="cd-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="cd-text">
+                                <h4>Direct Mail</h4>
+                                <a href="mailto:techverserehman@gmail.com">techverserehman@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="cd-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div class="cd-text">
+                                <h4>Base Operations</h4>
+                                <p>Punjab, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="cd-icon"><i class="fa-solid fa-comment-dots"></i></div>
+                            <div class="cd-text">
+                                <h4>Business Hours</h4>
+                                <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-social-links">
+                        <a href="https://www.youtube.com/@TechVerseRehman" target="_blank" rel="noopener" class="social-icon-btn youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@techverserehman" target="_blank" rel="noopener" class="social-icon-btn tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/techverserehman" target="_blank" rel="noopener" class="social-icon-btn instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/techverserehman" target="_blank" rel="noopener" class="social-icon-btn linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form Block -->
+                <div class="glass-panel contact-form-card reveal-element">
+                    <div class="contact-form-header">
+                        <h3>Send a Message</h3>
+                        <p>Fill out the fields. I will get back to you within 24-48 hours.</p>
+                    </div>
+                    
+                    <!-- Notification box -->
+                    <div class="form-notification" id="contact-notification"></div>
+
+                    <!-- Contact Form (Modular layout ready for EmailJS/Formspree action) -->
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contact-name" class="form-label">Full Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email" class="form-label">Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject" class="form-label">Subject</label>
+                            <input type="text" id="contact-subject" class="form-control" placeholder="Collaboration / Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message" class="form-label">Message</label>
+                            <textarea id="contact-message" class="form-control" placeholder="Describe your details here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER SUBSCRIPTION -->
+        <section class="section">
+            <div class="container">
+                <div class="glass-panel newsletter-card reveal-element">
+                    <div class="newsletter-icon">
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </div>
+                    <h2 class="newsletter-title">Subscribe to Tech Verse Newsletter</h2>
+                    <p class="newsletter-desc">Get the latest AI breakthroughs, automation guides, and productivity worksheets delivered straight to your inbox.</p>
+                    
+                    <!-- Notification box -->
+                    <div class="form-notification" id="newsletter-notification"></div>
+
+                    <form class="newsletter-form" id="newsletter-form" novalidate>
+                        <input type="email" id="newsletter-email" class="form-control" placeholder="Your Best Email Address" aria-label="Email address" required>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Subscribe</span> <i class="fa-solid fa-bell"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h4>Tech Verse Rehman</h4>
+                <p class="footer-desc">Empowering creators, entrepreneurs, and students with high-value digital knowledge, artificial intelligence strategies, and automation capabilities.</p>
+            </div>
+            
+            <div class="footer-links-col">
+                <h5>Navigation</h5>
+                <ul class="footer-links-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#skills">Expertise</a></li>
+                    <li><a href="#tools">Recommended AI Tools</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h5>Information</h5>
+                <ul class="footer-links-list">
+                    <li><a href="#videos">Featured Videos</a></li>
+                    <li><a href="#news">News & Articles</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="javascript:void(0)" onclick="openModal('privacy-modal')">Privacy Policy</a></li>
+                    <li><a href="javascript:void(0)" onclick="openModal('terms-modal')">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-brand">
+                <h5>Stay Updated</h5>
+                <p class="footer-desc"><small>Join our fast-growing community. Subscribe to get immediate notifications of new YouTube videos and resource sheets.</small></p>
+                <div class="footer-social-links">
+                    <a href="https://www.youtube.com/@TechVerseRehman" target="_blank" rel="noopener" class="social-icon-btn youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.tiktok.com/@techverserehman" target="_blank" rel="noopener" class="social-icon-btn tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/techverserehman" target="_blank" rel="noopener" class="social-icon-btn instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/techverserehman" target="_blank" rel="noopener" class="social-icon-btn linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <div class="copyright">
+                &copy; 2026 Tech Verse Rehman. All Rights Reserved. Designed by Antigravity.
+            </div>
+            <div class="footer-legal-links">
+                <a href="javascript:void(0)" onclick="openModal('privacy-modal')">Privacy Policy</a>
+                <a href="javascript:void(0)" onclick="openModal('terms-modal')">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- LEGAL MODALS -->
+    <!-- Privacy Modal -->
+    <div id="privacy-modal" class="modal-wrapper" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; z-index:10000; background:rgba(3,7,18,0.85); backdrop-filter:blur(8px); display:flex; justify-content:center; align-items:center;">
+        <div class="glass-panel modal-content" style="max-width:600px; width:90%; padding:30px; position:relative; overflow-y:auto; max-height:85vh; border:1px solid var(--border-glow); background:var(--bg-navy);">
+            <button onclick="closeModal('privacy-modal')" style="position:absolute; top:15px; right:15px; background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:1.5rem;"><i class="fa-solid fa-xmark"></i></button>
+            <h3 style="font-family:var(--font-headings); font-size:1.5rem; margin-bottom:15px; color:var(--primary);"><i class="fa-solid fa-shield-halved"></i> Privacy Policy</h3>
+            <div style="font-size:0.9rem; color:var(--text-muted); line-height:1.6; display:flex; flex-direction:column; gap:15px;">
+                <p>Welcome to Tech Verse Rehman's Privacy Policy page. We respect your privacy and are committed to protecting the personal information you share with us.</p>
+                <p><strong>1. Information Collection:</strong> When you subscribe to our newsletter or fill out the contact form, we collect the email address, name, and subject info that you provide. This information is strictly used to reply to your business queries and deliver marketing newsletter digests.</p>
+                <p><strong>2. Third-Party Links:</strong> Our website contains hyperlinks pointing to our official channels on YouTube, TikTok, Instagram, and LinkedIn, as well as curated AI tools. Please note that we are not responsible for the privacy structures of external platforms.</p>
+                <p><strong>3. Cookies:</strong> We utilize light tracking cookies to save your color/theme selection (Light/Dark mode) in your local web storage. No personal identification tracking occurs.</p>
+                <p>If you have any questions, you can reach out via techverserehman@gmail.com.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms Modal -->
+    <div id="terms-modal" class="modal-wrapper" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; z-index:10000; background:rgba(3,7,18,0.85); backdrop-filter:blur(8px); display:flex; justify-content:center; align-items:center;">
+        <div class="glass-panel modal-content" style="max-width:600px; width:90%; padding:30px; position:relative; overflow-y:auto; max-height:85vh; border:1px solid var(--border-glow); background:var(--bg-navy);">
+            <button onclick="closeModal('terms-modal')" style="position:absolute; top:15px; right:15px; background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:1.5rem;"><i class="fa-solid fa-xmark"></i></button>
+            <h3 style="font-family:var(--font-headings); font-size:1.5rem; margin-bottom:15px; color:var(--primary);"><i class="fa-solid fa-file-contract"></i> Terms & Conditions</h3>
+            <div style="font-size:0.9rem; color:var(--text-muted); line-height:1.6; display:flex; flex-direction:column; gap:15px;">
+                <p>By browsing this website, you are agreeing to comply with and be bound by the following terms of use.</p>
+                <p><strong>1. Content Usage:</strong> The intellectual material, visual elements, logo, and text descriptions showcased on this website are the property of Tech Verse Rehman. You may not copy or redistribute this code without authorization.</p>
+                <p><strong>2. Disclaimer:</strong> The educational content, AI tool recommendations, and freelancing strategies provided are for educational purposes. We do not guarantee financial milestones or specific growth numbers.</p>
+                <p><strong>3. Modifications:</strong> Tech Verse Rehman reserves the right to modify website sections, code blocks, and resources at any moment without prior notice.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor Follower -->
+    <div id="custom-cursor" class="custom-cursor">
+        <svg class="custom-cursor-svg" viewBox="0 0 24 24" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.5 3V19.5L9.75 14.25L15 21L19.5 18L14.25 11.25L21 9.75L4.5 3Z" fill="rgba(0, 191, 255, 0.15)" stroke="#00BFFF" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./script.js"></script>
+</body>
+</html>
